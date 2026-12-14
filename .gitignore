@@ -1,0 +1,15 @@
+/dist/
+/build/
+/data/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables & Telegram session files (CRITICAL for security)
+.env
+*.session
+*.session-journal
